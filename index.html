@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio - Rishu Rana</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER - Flexbox -->
+<header>
+  <div class="logo">My Portfolio</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO - Flexbox -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hi, I am<br><span class="animated-text">Full Stack Developer</span></h1>
+    <p>Building modern web applications with MERN stack.</p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+  <div class="hero-img">
+    <img src="profile.jpg.jpeg" alt="Profile Photo">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>Hello! My name is Rishu Rana, and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a B.Tech student at a reputed university pursuing a CS/IT degree, with a deep interest in technology and coding. I am exploring HTML, CSS, JavaScript and MERN stack development. With a hardworking and consistent mindset, I am determined to grow as a developer and build impactful projects that make a real impact.</p>
+</section>
+
+<!-- SKILLS - CSS Grid -->
+<section id="skills" class="section">
+  <h2>My Skills</h2>
+  <div class="grid-container">
+    <div class="card">HTML<br><small>Expert Level</small></div>
+    <div class="card">CSS<br><small>Expert Level</small></div>
+    <div class="card">JavaScript<br><small>Intermediate</small></div>
+  </div>
+</section>
+
+<!-- PROJECTS - CSS Grid -->
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+  <div class="grid-container projects-grid">
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A simple calculator web application.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Another responsive mini project.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form class="contact-form">
+    <label>Name</label>
+    <input type="text" placeholder="Enter your name" required>
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email" required>
+    <label>Message</label>
+    <textarea placeholder="Write your message" rows="4" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Rishu Rana. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#about">About</a> | <a href="#skills">Skills</a> | <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
